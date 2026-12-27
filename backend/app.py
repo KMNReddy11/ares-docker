@@ -1,4 +1,4 @@
-from flask import Flask , request, jsonify
+from flask import Flask , request, jsonify, render__template
 from bussiness import get_data
 
 app = Flask(__name__)
@@ -8,7 +8,7 @@ app = Flask(__name__)
 # @app.route("/") is a decorator that defines a route for the root URL ("/") of the web application. When a user accesses this URL, the associated function (hello_world) will be executed.
            
 def hello_world():
-    return "Hello, World!"
+    return render_template("index.html")
 
 @app.route("/api", methods=['GET'])
 def api():
